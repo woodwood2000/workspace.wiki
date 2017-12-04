@@ -1,2 +1,2 @@
-Welcome to the workspace wiki!
+Welcome to the workspace wiki!  
 home page
