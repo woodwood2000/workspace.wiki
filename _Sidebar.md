@@ -1,5 +1,5 @@
 * [Home]()
 * [Navigator]()
   * [Tool](tool)
-* [Command]()
+* [Command]
   * [Linux]()
